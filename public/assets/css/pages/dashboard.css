@@ -1,0 +1,381 @@
+/* ========================
+   صفحات الأوث واللوحات
+   ======================== */
+
+.auth-body {
+    background: radial-gradient(circle at top, #e0f2fe, #f9fafb 40%, #e5e7eb 100%);
+}
+
+.auth-page {
+    position: relative;
+    max-width: 1100px;
+    margin: 30px auto 20px;
+    padding: 10px;
+}
+
+/* دوائر خلفية */
+.auth-bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(18px);
+    opacity: 0.6;
+    z-index: -1;
+}
+
+.auth-bg-circle.circle-1 {
+    width: 220px;
+    height: 220px;
+    top: -40px;
+    left: -20px;
+    background: radial-gradient(circle, #16a34a, #22c55e);
+}
+
+.auth-bg-circle.circle-2 {
+    width: 280px;
+    height: 280px;
+    bottom: 10px;
+    right: -60px;
+    background: radial-gradient(circle, #0ea5e9, #22c55e);
+}
+
+.auth-bg-circle.circle-3 {
+    width: 180px;
+    height: 180px;
+    bottom: -40px;
+    left: 30%;
+    background: radial-gradient(circle, #f59e0b, #ec4899);
+}
+
+/* الكرت الرئيسي للأوث */
+.auth-card {
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 28px;
+    padding: 22px 22px 18px;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    backdrop-filter: blur(10px);
+}
+
+.auth-header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 4px;
+    color: var(--color-dark);
+}
+
+.auth-header p {
+    font-size: 0.9rem;
+    color: #4b5563;
+    margin-bottom: 14px;
+}
+
+/* خيارات الدخول */
+.auth-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.auth-option {
+    border-radius: 22px;
+    padding: 16px 14px 14px;
+    background: #f9fafb;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    border: 1px solid rgba(209, 213, 219, 0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        border-color 0.15s ease,
+        background 0.15s ease;
+}
+
+.auth-option-donor {
+    background: linear-gradient(135deg, #eff6ff, #e0f2fe);
+}
+
+.auth-option-organization {
+    background: linear-gradient(135deg, #ecfdf5, #fefce8);
+}
+
+.auth-option:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.18);
+    border-color: rgba(34, 197, 94, 0.8);
+}
+
+.auth-option-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.auth-icon-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    background: #ffffff;
+    box-shadow: 0 10px 22px rgba(15, 23, 42, 0.15);
+}
+
+.auth-option h2 {
+    font-size: 1.1rem;
+    margin-bottom: 2px;
+    color: #111827;
+}
+
+.auth-option span {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+/* قائمة الميزات */
+.auth-option-list {
+    list-style: none;
+    margin: 6px 0 10px;
+    padding-right: 0;
+    font-size: 0.85rem;
+    color: #4b5563;
+}
+
+.auth-option-list li {
+    position: relative;
+    padding-right: 18px;
+    margin-bottom: 6px;
+}
+
+.auth-option-list li::before {
+    content: "•";
+    position: absolute;
+    right: 5px;
+    top: 0;
+    color: var(--color-primary);
+}
+
+/* أزرار الأوث */
+.auth-actions {
+    margin-top: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.auth-btn-main {
+    width: 100%;
+    justify-content: center;
+}
+
+.auth-link {
+    font-size: 0.82rem;
+    color: #4b5563;
+    text-decoration: none;
+}
+
+.auth-link span {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.auth-link span:hover {
+    text-decoration: underline;
+}
+
+/* فوتر الأوث */
+.auth-footer {
+    max-width: 1100px;
+    margin: 0 auto 18px;
+    padding: 6px 18px 0;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+/* ========================
+   لوحات التحكم (Dashboard)
+   ======================== */
+
+.dashboard-layout {
+    max-width: 1200px;
+    margin: 20px auto 20px;
+    padding: 0 8px 8px;
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 18px;
+}
+
+.dashboard-sidebar {
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: var(--shadow-soft);
+    padding: 14px 12px;
+    align-self: flex-start;
+}
+
+.sidebar-section + .sidebar-section {
+    margin-top: 16px;
+}
+
+.sidebar-section h3 {
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    color: #111827;
+}
+
+.sidebar-section ul {
+    list-style: none;
+    font-size: 0.86rem;
+}
+
+.sidebar-section li {
+    margin-bottom: 5px;
+}
+
+.sidebar-section a {
+    display: block;
+    text-decoration: none;
+    color: #4b5563;
+    padding: 6px 8px;
+    border-radius: 10px;
+    transition: 0.15s;
+}
+
+.sidebar-section li.active a,
+.sidebar-section a:hover {
+    background: #ecfdf3;
+    color: var(--color-primary);
+}
+
+.dashboard-main {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* بطاقات الملخص */
+.dash-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.dash-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 10px 12px;
+    box-shadow: var(--shadow-soft);
+}
+
+.dash-card-label {
+    display: block;
+    font-size: 0.82rem;
+    color: #6b7280;
+    margin-bottom: 4px;
+}
+
+.dash-card-value {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--color-dark);
+}
+
+.dash-card-sub {
+    display: block;
+    font-size: 0.78rem;
+    color: #6b7280;
+    margin-top: 2px;
+}
+
+.dash-card-soft {
+    background: linear-gradient(135deg, #ecfdf3, #fef9c3);
+}
+
+.dash-card-link {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 0.8rem;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+/* أقسام داخل اللوحة */
+.dash-section {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 14px 14px 12px;
+    box-shadow: var(--shadow-soft);
+}
+
+.dash-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.dash-section-header h2 {
+    font-size: 1.05rem;
+    color: var(--color-dark);
+}
+
+.dash-link {
+    font-size: 0.82rem;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+/* جدول اللوحة */
+.dash-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.dash-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+}
+
+.dash-table thead {
+    background: #eff6ff;
+}
+
+.dash-table th,
+.dash-table td {
+    padding: 8px 6px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.dash-table tbody tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+/* شارات الحالة */
+.status-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 999px;
+    color: #ffffff;
+}
+
+.status-done {
+    background: #16a34a;
+}
+
+.status-in {
+    background: #f97316;
+}
+
+.status-soon {
+    background: #6b7280;
+}

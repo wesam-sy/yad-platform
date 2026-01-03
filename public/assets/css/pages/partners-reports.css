@@ -1,0 +1,193 @@
+/* ===================================================
+   Partners Reports (Index + Show)
+   =================================================== */
+
+/* Toolbar (Index) */
+.partners-reports-page .reports-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+.partners-reports-page .reports-filter-form {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: #374151;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 999px;
+    padding: 6px 10px;
+}
+
+.partners-reports-page .reports-filter-label {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.partners-reports-page .reports-filter-select {
+    padding: 6px 10px;
+    border-radius: 999px;
+    border: 1px solid #d1d5db;
+    font-size: 0.82rem;
+    background: #fff;
+    cursor: pointer;
+    min-width: 140px;
+}
+
+.partners-reports-page .reports-filter-select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.18);
+}
+
+/* Table */
+.partners-reports-page .dash-table-wrapper {
+    margin-top: 10px;
+}
+
+.partners-reports-page .dash-table thead {
+    background: #f1f5f9;
+}
+
+.partners-reports-page .dash-table th {
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.partners-reports-page .dash-table td {
+    color: #111827;
+}
+
+.partners-reports-page .dash-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.partners-reports-page .reports-empty {
+    text-align: center;
+    padding: 14px 0;
+    font-size: 0.9rem;
+    color: #6b7280;
+}
+
+.partners-reports-page .reports-pagination {
+    margin-top: 12px;
+}
+
+/* Shared link */
+.partners-reports-page .dash-link {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    font-weight: 700;
+}
+
+/* ===================================================
+   Report Show Page
+   =================================================== */
+
+.partners-report-show-page .report-header {
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.partners-report-show-page .report-title-block {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.partners-report-show-page .report-title {
+    margin: 0;
+}
+
+.partners-report-show-page .report-subtitle {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.partners-report-show-page .report-status {
+    font-size: 0.85rem;
+    align-self: flex-start;
+}
+
+.partners-report-show-page .report-box {
+    border-radius: 14px;
+    padding: 12px 14px;
+    margin-top: 12px;
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+}
+
+.partners-report-show-page .report-project {
+    background: #f9fafb;
+}
+
+.partners-report-show-page .report-notes {
+    background: #fefce8;
+    border-style: dashed;
+    border-color: #eab308;
+}
+
+.partners-report-show-page .report-box-title {
+    margin: 0 0 8px 0;
+    font-size: 0.95rem;
+    color: #0f172a;
+}
+
+.partners-report-show-page .report-box-text {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #111827;
+}
+
+.partners-report-show-page .report-pre {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #111827;
+    white-space: pre-wrap;
+    line-height: 1.8;
+}
+
+.partners-report-show-page .report-muted {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.partners-report-show-page .report-back-row {
+    margin-top: 14px;
+}
+
+/* ===================================================
+   Responsive
+   =================================================== */
+
+@media (max-width: 900px) {
+    .partners-reports-page .dash-section-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+@media (max-width: 650px) {
+    .partners-reports-page .reports-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .partners-reports-page .reports-filter-form {
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .partners-reports-page .reports-filter-select {
+        width: 100%;
+        min-width: 0;
+    }
+}

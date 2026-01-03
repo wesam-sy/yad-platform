@@ -1,0 +1,44 @@
+/* صفحة تسجيل الشريك - فقط إضافات بسيطة فوق auth/base */
+
+.partners-register-page .auth-card{
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+/* Alerts */
+.alert{
+  padding: 10px 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  font-size: .9rem;
+}
+
+.alert-danger{
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid rgba(185, 28, 28, .25);
+}
+
+.alert-list{
+  margin: 6px 0 0;
+  padding-right: 18px;
+}
+
+/* Form helpers */
+.form-divider{
+  margin: 14px 0;
+  border: none;
+  border-top: 1px dashed #e5e7eb;
+}
+
+.form-hint{
+  margin-top: 10px;
+  font-size: .85rem;
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+.partners-register-submit{
+  margin-top: 8px;
+  width: 100%;
+}

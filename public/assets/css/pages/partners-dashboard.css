@@ -1,0 +1,169 @@
+/* ===============================
+   Partners Dashboard – Page CSS
+   One unified nav style
+   =============================== */
+
+.partners-dashboard-page{
+  padding:10px 0 20px;
+}
+
+.partners-dashboard-page .main-header{
+  margin-bottom:18px;
+}
+
+/* Layout */
+.partners-dashboard-page .dashboard-layout{
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 10px;
+  display:grid;
+  grid-template-columns:260px minmax(0,1fr);
+  gap:18px;
+}
+
+/* Sidebar */
+.partners-dashboard-page .dashboard-sidebar{
+  background:#fff;
+  border-radius:18px;
+  box-shadow:var(--shadow-soft);
+  padding:14px 12px;
+  align-self:flex-start;
+}
+
+.partners-dashboard-page .sidebar-section h3{
+  font-size:.9rem;
+  margin-bottom:8px;
+  color:var(--color-dark);
+}
+
+/* ===============================
+   Unified Nav (Header + Sidebar)
+   =============================== */
+
+/* Works for <nav class="dashboard-nav"> and <ul class="dashboard-nav"> */
+.partners-dashboard-page .dashboard-nav{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+/* If it's a UL in sidebar, make it vertical */
+.partners-dashboard-page ul.dashboard-nav{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+
+/* Link style shared everywhere */
+.partners-dashboard-page .nav-link{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:7px 10px;
+  border-radius:12px;
+  text-decoration:none;
+  font-size:.85rem;
+  color:#4b5563;
+  transition:0.15s ease;
+  white-space:nowrap;
+}
+
+/* Active + Hover */
+.partners-dashboard-page .nav-link:hover,
+.partners-dashboard-page .nav-link.active{
+  background:#ecfdf3;
+  color:var(--color-primary);
+  font-weight:600;
+}
+
+/* Optional: make header nav look slightly tighter */
+.partners-dashboard-page .main-header .dashboard-nav .nav-link{
+  padding:6px 10px;
+  border-radius:999px;
+}
+
+/* Main content */
+.partners-dashboard-page .dashboard-main{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+/* Sections */
+.partners-dashboard-page .dash-section{
+  background:#fff;
+  border-radius:18px;
+  padding:16px 16px 14px;
+  box-shadow:var(--shadow-soft);
+}
+
+.partners-dashboard-page .dash-section-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+}
+
+.partners-dashboard-page .dash-section-header h2{
+  font-size:1.05rem;
+  color:var(--color-dark);
+}
+
+/* Cards */
+.partners-dashboard-page .dash-cards{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+}
+
+.partners-dashboard-page .dash-card{
+  background:#fff;
+  border-radius:16px;
+  padding:14px 12px;
+  box-shadow:var(--shadow-soft);
+  border:1px solid #e5e7eb;
+}
+
+.partners-dashboard-page .dash-card-soft{
+  background:linear-gradient(135deg,#ecfdf3,#fefce8);
+  border:none;
+}
+
+.partners-dashboard-page .dash-card-label{
+  display:block;
+  font-size:.8rem;
+  color:#6b7280;
+  margin-bottom:6px;
+}
+
+.partners-dashboard-page .dash-card-value{
+  display:block;
+  font-size:1.6rem;
+  font-weight:700;
+  color:var(--color-dark);
+}
+
+/* Responsive */
+@media (max-width:1000px){
+  .partners-dashboard-page .dashboard-layout{
+    grid-template-columns:minmax(0,1fr);
+  }
+  .partners-dashboard-page .dashboard-sidebar{
+    order:-1;
+  }
+  .partners-dashboard-page .dash-cards{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media (max-width:600px){
+  .partners-dashboard-page .dash-cards{
+    grid-template-columns:minmax(0,1fr);
+  }
+  .partners-dashboard-page .main-header .dashboard-nav{
+    gap:6px;
+  }
+}

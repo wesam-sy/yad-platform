@@ -1,0 +1,47 @@
+/* مسافة تحت الناف بار (لهذه الصفحة فقط) */
+.impact-page{
+  padding-top: 100px; /* عدّل الرقم إذا الناف أعلى/أقصر */
+}
+/* صفحة الأثر */
+.impact-page{max-width:1150px;margin:0 auto 28px;}
+.impact-hero{background:linear-gradient(135deg,#ecfdf3,#e0f2fe);border:1px solid rgba(148,163,184,.35);border-radius:24px;box-shadow:var(--shadow-soft);padding:18px 18px 16px;}
+.impact-hero h1{font-size:1.5rem;color:var(--color-dark);margin-bottom:6px;}
+.impact-hero p{color:#475569;font-size:.92rem;line-height:1.8;}
+
+.impact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px;}
+.impact-card{background:#fff;border-radius:18px;box-shadow:var(--shadow-soft);border:1px solid rgba(209,213,219,.85);padding:14px 14px 12px;}
+.impact-card .label{display:block;font-size:.82rem;color:#64748b;margin-bottom:6px;}
+.impact-card .value{display:block;font-size:1.35rem;font-weight:800;color:var(--color-dark);}
+.impact-card .hint{display:block;font-size:.78rem;color:#6b7280;margin-top:4px;}
+
+.impact-section{margin-top:16px;background:#fff;border-radius:18px;box-shadow:var(--shadow-soft);border:1px solid rgba(209,213,219,.85);padding:14px 14px 12px;}
+.impact-section-header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap;}
+.impact-section-header h2{font-size:1.05rem;color:var(--color-dark);margin:0;}
+.impact-section-header .sub{font-size:.82rem;color:#64748b;}
+
+.impact-top-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;}
+.impact-project{background:#f8fafc;border:1px solid rgba(148,163,184,.35);border-radius:18px;padding:12px 12px 10px;}
+.impact-project h3{font-size:.98rem;color:#0f172a;margin-bottom:6px;}
+.impact-project p{font-size:.84rem;color:#475569;line-height:1.8;margin-bottom:10px;}
+
+.impact-progress{margin-top:6px;}
+.impact-progress .row{display:flex;justify-content:space-between;gap:8px;font-size:.8rem;color:#64748b;margin-bottom:6px;}
+.impact-progress strong{color:#0f172a;}
+
+.impact-table-wrap{width:100%;overflow-x:auto;}
+
+.impact-empty{background:#f8fafc;border:1px dashed rgba(148,163,184,.6);border-radius:16px;padding:12px 12px;font-size:.9rem;color:#475569;}
+.impact-empty strong{color:#0f172a;}
+
+.impact-note{margin-top:10px;font-size:.82rem;color:#64748b;}
+.impact-note code{background:#0b1220;color:#e5e7eb;padding:2px 6px;border-radius:8px;}
+
+@media (max-width: 1000px){
+  .impact-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .impact-top-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media (max-width: 650px){
+  .impact-grid{grid-template-columns:minmax(0,1fr);}
+  .impact-top-grid{grid-template-columns:minmax(0,1fr);}
+  .impact-hero{border-radius:18px;}
+}

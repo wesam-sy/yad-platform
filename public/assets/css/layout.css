@@ -1,0 +1,314 @@
+/* أقسام عامة */
+.modules-section {
+    max-width: 1150px;
+    margin: 0 auto 28px;
+}
+
+.modules-section h2 {
+    font-size: 1.4rem;
+    margin-bottom: 6px;
+    color: var(--color-dark);
+}
+
+.section-subtitle {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-bottom: 16px;
+}
+
+.modules-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+/* خطوات عمل المنصة */
+.steps-section {
+    margin-top: 4px;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* نموذج التواصل - تخطيط */
+.contact-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr);
+    gap: 18px;
+}
+
+/* الفوتر - تخطيط */
+.footer-top {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 18px;
+    padding: 0 18px 18px;
+}
+/* ===== Glass / Floating Navbar like example ===== */
+
+/* خلي الهيدر يندمج فوق الهيرو بدون حواف/كرت
+   ويظل ظاهر أثناء السكرول مثل جود */
+.main-header.header-glass{
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1100;
+
+  /* بدون كرت / بدون حواف */
+  margin: 0;
+  border-radius: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+
+  /* نفس توزيع العناصر */
+  max-width: none;
+  padding: 18px 26px;
+
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 14px;
+
+  transition:
+    background 0.22s ease,
+    box-shadow 0.22s ease,
+    backdrop-filter 0.22s ease,
+    -webkit-backdrop-filter 0.22s ease,
+    padding 0.22s ease;
+}
+
+/* حالة السكرول: خلفية شفافة-زجاجية خفيفة (بدون أن تصير كتلة لون قوية) */
+.main-header.header-glass.is-scrolled{
+  background: rgba(255,255,255,.82);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  padding: 12px 26px;
+}
+
+/* Brand يمين */
+.brand{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  min-width: max-content;
+}
+.brand-text{ display: flex; flex-direction: column; }
+.brand .site-logo{ height: 70px; }
+
+/* روابط المنتصف */
+/* Nav links: أعلى السلايدر تكون واضحة (بيضاء) */
+.main-header.header-glass .main-nav a,
+.main-header.header-glass .nav-dropdown-toggle{
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(2, 10, 3, 0.96);
+  font-weight: 800;
+  text-shadow: 0 2px 14px rgba(15,23,42,.55);
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.main-header.header-glass .main-nav a:hover,
+.main-header.header-glass .nav-dropdown-toggle:hover{
+  background: rgba(255,255,255,.16);
+  color: #fff;
+}
+
+.main-header.header-glass .main-nav a.active{
+  background: rgba(255,255,255,.22);
+  color: #fff;
+}
+
+/* أثناء السكرول: النص يتحول داكن (لأن الخلفية صارت فاتحة) */
+.main-header.header-glass.is-scrolled .main-nav a,
+.main-header.header-glass.is-scrolled .nav-dropdown-toggle{
+  color: #0f172a;
+  text-shadow: none;
+}
+
+.main-header.header-glass.is-scrolled .main-nav a:hover,
+.main-header.header-glass.is-scrolled .nav-dropdown-toggle:hover{
+  background: rgba(15, 23, 42, 0.06);
+}
+
+.main-header.header-glass.is-scrolled .main-nav a.active{
+  background: rgba(15, 23, 42, 0.10);
+}
+
+/* أزرار اليسار */
+.header-actions{
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: max-content;
+}
+/* مسافة بين الناف بار وأول محتوى (الهيرو) */
+.main-header + * {
+    margin-top: 24px;
+}
+
+/* عشان الأزرار تطلع مثل كبسولات فوق السلايدر */
+.main-header.header-glass .chip-btn{
+  background: rgba(172, 233, 153, 0.92);
+  border: 1px solid rgba(255,255,255,.60);
+  color: #0f172a;
+}
+
+.main-header.header-glass .chip-primary{
+  color: #fff;
+  border-color: rgba(255,255,255,.30);
+}
+
+/* أثناء السكرول نخلي الأزرار أنظف وأقل لمعان */
+.main-header.header-glass.is-scrolled .chip-btn{
+  background: rgba(134, 219, 100, 0.95);
+  border-color: rgba(15, 23, 42, 0.08);
+}
+
+/* Buttons like chips */
+.chip-btn{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.92rem;
+  color: var(--text);
+  background: rgba(255,255,255,.65);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+  transition: 0.15s ease;
+}
+.chip-btn:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 16px 34px rgba(15, 23, 42, 0.10);
+}
+
+.chip-primary{
+  color: #fff;
+  background: linear-gradient(135deg, var(--color-primary), #22c55e);
+  border-color: rgba(255,255,255,.18);
+}
+
+/* Dropdown menu readability فوق السلايدر */
+.main-header.header-glass .nav-dropdown-menu{
+  background: rgba(255,255,255,.96);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.18);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.main-header.header-glass .nav-dropdown-menu a{
+  color: #0f172a;
+}
+
+.main-header.header-glass .nav-dropdown-menu a:hover{
+  background: rgba(22, 163, 74, 0.10);
+  color: #0f172a;
+}
+
+/* Nav links slimmer like example */
+.main-header.header-glass .main-nav{
+  justify-content: center;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Dropdown: على الديسكتوب hover — على الموبايل click بالـ JS عندك */
+@media (min-width: 901px){
+  .nav-dropdown:hover .nav-dropdown-menu{ display: block; }
+}
+@media (max-width: 900px){
+  .nav-dropdown:hover .nav-dropdown-menu{ display: none; }
+}
+
+/* Mobile layout */
+@media (max-width: 900px){
+  .main-header.header-glass{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    border-radius: 0;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 12px 14px;
+  }
+
+  .header-actions{
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  /* خلي الناف تظهر/تختفي */
+  .main-nav{
+    width: 100%;
+    justify-content: flex-start;
+    display: none;
+    padding-top: 6px;
+  }
+  .main-nav.is-open{ display: flex; }
+
+  /* خلي الروابط تتوزع بوضوح */
+  .main-nav a, .nav-dropdown-toggle{
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-dropdown-menu{
+    position: static;
+    min-width: 100%;
+    box-shadow: none;
+    border-radius: var(--radius-md);
+    margin-top: 8px;
+  }
+}
+
+/* Simple nav toggle style (إن لم يكن عندك) */
+.nav-toggle{
+  width: 44px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 23, 42, 0.10);
+  background: rgba(255,255,255,.65);
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 12px;
+  cursor: pointer;
+}
+.nav-toggle-line{
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(15, 23, 42, 0.65);
+}
+
+/* إزالة أي فراغ خارجي بين الهيرو/السلايدر والناف */
+.hero-slider{ padding-top: 0 !important; }
+.hero-slider__viewport{ margin-top: 0 !important; }
+
+/* لكن أنزل محتوى النص داخل السلايدر تحت الناف (مثل جود) */
+.hero-slider .hero-slide__content{ padding-top: 110px; }
+@media (max-width: 768px){
+  .hero-slider .hero-slide__content{ padding-top: 90px; }
+}

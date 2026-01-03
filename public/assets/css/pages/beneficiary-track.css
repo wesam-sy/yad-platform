@@ -1,0 +1,208 @@
+/* ===============================
+   Page: Beneficiary Track
+   =============================== */
+
+.beneficiary-track-page{
+  position: relative;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 120px 16px 48px; /* مسافة تحت الناف */
+  overflow: hidden;
+  direction: rtl;
+  background: #f8fafc;
+}
+
+/* خلفية ناعمة */
+.beneficiary-track-page::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(600px 320px at 80% 10%, rgba(16,185,129,.12), transparent 60%),
+    radial-gradient(520px 320px at 10% 85%, rgba(59,130,246,.10), transparent 60%),
+    linear-gradient(180deg, #f8fafc, #f1f5f9);
+  z-index: 0;
+}
+
+/* دوائر الخلفية (نفس ستايل auth) */
+.auth-bg-circle{
+  position: absolute;
+  border-radius: 999px;
+  opacity: .55;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.circle-1{
+  width: 420px;
+  height: 420px;
+  top: -170px;
+  right: -150px;
+  background: rgba(16,185,129,.20);
+}
+
+.circle-2{
+  width: 520px;
+  height: 520px;
+  bottom: -240px;
+  left: -200px;
+  background: rgba(59,130,246,.18);
+}
+
+/* الكرت */
+.beneficiary-track-page .auth-card{
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 760px;
+  background: rgba(255,255,255,.95);
+  border: 1px solid rgba(148,163,184,.35);
+  border-radius: 24px;
+  box-shadow: 0 25px 60px rgba(15,23,42,.12);
+  padding: 22px 22px 18px;
+  backdrop-filter: blur(10px);
+}
+
+/* الرأس */
+.beneficiary-track-page .auth-header{
+  margin-bottom: 14px;
+}
+
+.beneficiary-track-page .auth-header h1{
+  margin: 0 0 8px;
+  font-size: 1.65rem;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.beneficiary-track-page .auth-header p{
+  margin: 0;
+  color: #475569;
+  font-size: .95rem;
+  line-height: 1.9;
+}
+
+/* Alerts */
+.alert{
+  border-radius: 16px;
+  padding: 12px 14px;
+  margin: 14px 0 16px;
+  font-size: .92rem;
+  border: 1px solid rgba(244,63,94,.30);
+  background: rgba(244,63,94,.08);
+  color: #881337;
+}
+
+.alert-list{
+  margin: 8px 0 0;
+  padding: 0 18px 0 0;
+}
+
+.alert-list li{ margin: 4px 0; }
+
+/* الفورم */
+.beneficiary-track-page .settings-form{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* نخلي رقم الجوال full width */
+.beneficiary-track-page .settings-form .form-group:first-child{
+  grid-column: 1 / -1;
+}
+
+/* حقول */
+.form-group{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label{
+  font-weight: 800;
+  font-size: .9rem;
+  color: #0f172a;
+}
+
+.form-group input{
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(148,163,184,.45);
+  background: #fff;
+  padding: 11px 12px;
+  font-size: .95rem;
+  color: #0f172a;
+  outline: none;
+  transition: .15s ease;
+}
+
+.form-group input::placeholder{ color: #94a3b8; }
+
+.form-group input:focus{
+  border-color: rgba(16,185,129,.65);
+  box-shadow: 0 0 0 4px rgba(16,185,129,.15);
+}
+
+/* زر الإرسال */
+.auth-btn-main{
+  grid-column: 1 / -1;
+  width: 100%;
+  border-radius: 18px;
+  padding: 13px 16px;
+  font-weight: 900;
+  font-size: 1.05rem;
+  margin-top: 6px;
+}
+
+/* زر أساسي (احتياط لو ما عندك نظام عام) */
+.btn.primary{
+  border: 0;
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+  color: #fff;
+  cursor: pointer;
+  transition: .15s ease;
+}
+
+.btn.primary:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 18px 26px rgba(16,185,129,.25);
+}
+
+/* روابط أسفل الفورم */
+.auth-footer-links{
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px dashed rgba(148,163,184,.45);
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  color: #475569;
+  font-size: .92rem;
+}
+
+.auth-footer-links a{
+  color: #0f172a;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.auth-footer-links a:hover{ text-decoration: underline; }
+
+/* Responsive */
+@media (max-width: 768px){
+  .beneficiary-track-page{
+    padding: 92px 14px 36px;
+  }
+
+  .beneficiary-track-page .auth-card{
+    padding: 18px 16px 16px;
+    border-radius: 20px;
+  }
+
+  .beneficiary-track-page .settings-form{
+    grid-template-columns: 1fr;
+  }
+}

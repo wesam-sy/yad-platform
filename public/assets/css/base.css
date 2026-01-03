@@ -1,0 +1,972 @@
+/* إعدادات عامة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Cairo", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f5f7fb;
+    color: #111827;
+    line-height: 1.7;
+}
+
+/* ألوان رئيسية لهوية المنصة */
+:root {
+    --color-primary: #16a34a;   /* أخضر: عطاء ونماء */
+    --color-secondary: #0ea5e9; /* أزرق تركوازي */
+    --color-accent: #f59e0b;    /* برتقالي دافئ */
+    --color-soft: #e0f2fe;
+    --color-dark: #0f172a;
+    --radius-lg: 18px;
+    --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.site-logo {
+    height: 54px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* شريط علوي */
+.top-bar {
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    color: #fff;
+    text-align: center;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+}
+
+/* الهيدر */
+.main-header {
+    max-width: 1150px;
+    margin: 16px auto 8px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    
+}
+
+.header-light {
+    background: #ffffff;
+    box-shadow: var(--shadow-soft);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 16px;
+    background: radial-gradient(circle at 30% 30%, #ffffff, var(--color-primary));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1rem;
+    box-shadow: 0 10px 22px rgba(22, 163, 74, 0.45);
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.logo-subtitle {
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+/* الناف بار */
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    /* height: 10px; */
+
+}
+
+.main-nav a,
+.nav-dropdown-toggle {
+    text-decoration: none;
+    color: #4b5563;
+    padding: 6px 12px;
+    border-radius: 999px;
+    transition: 0.2s;
+    background: transparent;
+    border: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+.main-nav a:hover,
+.nav-dropdown-toggle:hover {
+    background: #ecfdf3;
+    color: var(--color-primary);
+}
+
+.main-nav a.active {
+    background: var(--color-primary);
+    color: #bd6464;
+}
+
+/* قوائم منسدلة */
+.nav-dropdown {
+    position: relative;
+}
+
+.nav-dropdown-menu {
+    position: absolute;
+    top: 110%;
+    right: 0;
+    min-width: 190px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: var(--shadow-soft);
+    padding: 6px 0;
+    display: none;
+    z-index: 20;
+}
+
+.nav-dropdown-menu a {
+    display: block;
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    text-decoration: none;
+    color: #4b5563;
+}
+
+.nav-dropdown-menu a:hover {
+    background: #ecfdf3;
+    color: var(--color-primary);
+}
+
+.nav-dropdown:hover .nav-dropdown-menu {
+    display: block;
+}
+
+/* أزرار عامة */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 18px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background 0.15s ease,
+        color 0.15s ease;
+}
+
+.btn.primary {
+    background: linear-gradient(135deg, var(--color-primary), #22c55e);
+    color: #ffffff;
+    box-shadow: 0 10px 28px rgba(22, 163, 74, 0.5);
+}
+
+.btn.primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 35px rgba(22, 163, 74, 0.55);
+}
+
+.btn.outline {
+    background: #ffffff;
+    color: var(--color-primary);
+    border: 1px solid #d1d5db;
+}
+
+.btn.outline:hover {
+    background: #ecfdf3;
+}
+
+.btn-sm {
+    padding: 7px 14px;
+    font-size: 0.85rem;
+}
+
+/* كروت عامة */
+.module-card {
+    background: #ffffff;
+    border-radius: var(--radius-lg);
+    padding: 16px 14px;
+    box-shadow: var(--shadow-soft);
+    border-top: 3px solid rgba(34, 197, 94, 0.35);
+}
+
+/* نموذج التواصل (حقول عامة) */
+.form-group {
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 4px;
+    color: #374151;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    padding: 8px 10px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    background: #f9fafb;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 1px rgba(22, 163, 74, 0.25);
+}
+
+/* الفوتر */
+.main-footer {
+    background: #0b1120;
+    color: #9ca3af;
+    padding-top: 22px;
+    margin-top: 18px;
+}
+
+.footer-col h4 {
+    color: #e5e7eb;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+.footer-col p {
+    font-size: 0.85rem;
+    color: #9ca3af;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col li {
+    margin-bottom: 6px;
+}
+
+.footer-col a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-size: 0.85rem;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid #111827;
+    text-align: center;
+    padding: 10px 18px 14px;
+    font-size: 0.8rem;
+}
+
+
+/* =========================================================
+   ✅ Mobile/Tablet Navbar: hide main nav + side drawer
+   - لا يحذف شيء من كودك، فقط إضافة في نهاية الملف
+   - يعمل مع:
+     .nav-toggle.js-nav-toggle
+     .nav-overlay.js-nav-overlay
+     .side-nav.js-side-nav
+     .js-side-nav-content
+   ========================================================= */
+
+/* افتراضيًا: القائمة الجانبية والـ overlay مخفية */
+.nav-overlay,
+.side-nav {
+    display: none;
+}
+
+/* ✅ تابلت/جوال: أقل من 992px */
+@media (max-width: 991px) {
+
+    /* 1) إخفاء روابط الناف داخل الهيدر */
+    .main-header .main-nav {
+        display: none !important;
+    }
+
+    /* 2) إظهار زر الثلاث خطوط */
+    .nav-toggle {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 40px;
+        border-radius: 999px;
+        border: 1px solid rgba(15, 23, 42, 0.10);
+        background: rgba(255, 255, 255, 0.75);
+        cursor: pointer;
+        position: relative;
+        z-index: 4000;
+    }
+
+    .nav-toggle-line {
+        width: 18px;
+        height: 2px;
+        background: rgba(15, 23, 42, 0.75);
+        border-radius: 2px;
+        display: block;
+        margin: 3px 0;
+    }
+
+    /* 3) Overlay */
+    .nav-overlay {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.45);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.2s ease;
+        z-index: 3000;
+    }
+
+    /* 4) Side Drawer */
+    .side-nav {
+        display: block;
+        position: fixed;
+        top: 0;
+        right: 0; /* RTL: من اليمين */
+        height: 100vh;
+        width: min(86vw, 360px);
+        background: #ffffff;
+        border-left: 1px solid rgba(15, 23, 42, 0.08);
+        box-shadow: 0 18px 50px rgba(15, 23, 42, 0.22);
+        transform: translateX(110%);
+        transition: transform 0.22s ease;
+        z-index: 3500;
+        padding: 12px;
+    }
+
+    .side-nav__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 8px 6px 12px;
+        border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+        margin-bottom: 10px;
+    }
+
+    .side-nav__title {
+        font-weight: 800;
+        color: #111827;
+    }
+
+    .side-nav__close {
+        border: 0;
+        background: transparent;
+        font-size: 22px;
+        cursor: pointer;
+        padding: 6px 10px;
+        border-radius: 10px;
+    }
+
+    .side-nav__close:hover {
+        background: rgba(15, 23, 42, 0.06);
+    }
+
+    .side-nav__content {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 6px;
+        overflow: auto;
+        max-height: calc(100vh - 70px);
+    }
+
+    /* روابط عادية */
+    .side-nav__content a {
+        text-decoration: none;
+        color: #111827;
+        font-weight: 700;
+        padding: 10px 12px;
+        border-radius: 12px;
+        background: rgba(15, 23, 42, 0.03);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .side-nav__content a:hover {
+        background: #ecfdf3;
+        color: var(--color-primary);
+    }
+
+    /* مجموعة dropdown داخل السايد */
+    .side-nav-group {
+        border-radius: 12px;
+        background: rgba(15, 23, 42, 0.02);
+        padding: 6px;
+    }
+
+    .side-nav-group > button {
+        width: 100%;
+        border: 0;
+        background: transparent;
+        cursor: pointer;
+        padding: 10px 12px;
+        border-radius: 12px;
+        font-weight: 800;
+        color: #111827;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .side-nav-group > button:hover {
+        background: rgba(15, 23, 42, 0.05);
+    }
+
+    .side-nav-sub {
+        display: none;
+        padding: 6px;
+        gap: 8px;
+        flex-direction: column;
+    }
+
+    .side-nav-group.is-open .side-nav-sub {
+        display: flex;
+    }
+
+    .side-nav-sub a {
+        background: transparent;
+        color: #4b5563;
+        font-weight: 600;
+        padding: 10px 12px;
+        border-radius: 10px;
+    }
+
+    .side-nav-sub a:hover {
+        background: rgba(14, 165, 233, 0.08);
+        color: #111827;
+    }
+
+    /* 5) حالة الفتح */
+    body.nav-open .nav-overlay {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    body.nav-open .side-nav {
+        transform: translateX(0);
+    }
+}
+
+/* ✅ ديسكتوب: رجّع الناف الطبيعي وخلّي الزر/السايد مخفيين */
+@media (min-width: 992px) {
+    .main-header .main-nav {
+        display: flex !important;
+    }
+
+    .nav-toggle {
+        display: none !important;
+    }
+
+    .nav-overlay,
+    .side-nav {
+        display: none !important;
+    }
+}
+
+/*000000000000000000000000000000000000000000*/
+
+/* =========================
+   FIX: Tablet Header Layout
+========================= */
+
+@media (max-width: 991px) {
+
+  /* الهيدر نفسه */
+  .main-header {
+    max-width: 100%;
+    margin: 12px 12px;
+    padding: 10px 14px;
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+
+    background: #ffffff;
+    box-shadow: var(--shadow-soft);
+  }
+
+  /* ===== جهة الشعار ===== */
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .brand-text {
+    line-height: 1.2;
+  }
+
+  /* ===== نخفي روابط الناف في التابلت ===== */
+  .main-nav {
+    display: none !important;
+  }
+
+  /* ===== جهة الأيقونات (3 عناصر) ===== */
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* فرق واضح بين الأيقونات */
+    flex-shrink: 0;
+  }
+
+  /* زر تسجيل الدخول */
+  .header-actions .chip-btn {
+    height: 36px;
+    padding: 0 14px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  /* زر اللغة EN */
+  .header-actions form button {
+    height: 36px;
+    min-width: 44px;
+    padding: 0 12px;
+    font-weight: 700;
+  }
+
+  /* زر الهامبرغر */
+  .nav-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 36px;
+
+    border-radius: 999px;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+  }
+
+  .nav-toggle-line {
+    background: #111827;
+  }
+}
+
+/*000000000000000000000000000000000000000000000000000000000000000000000/
+/* =========================
+   FORCE FIX: Tablet header alignment (works even if other css overrides)
+   targets: .main-header.header-glass.header-jood
+========================= */
+
+@media (max-width: 991px){
+
+  /* 1) الهيدر */
+  header.main-header.header-glass.header-jood{
+    position: relative !important;
+    max-width: 100% !important;
+    margin: 12px 12px !important;
+    padding: 10px 14px !important;
+    border-radius: 18px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 14px !important;
+
+    background: #fff !important;          /* بدون شفافية */
+    box-shadow: var(--shadow-soft) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  /* 2) نخفي روابط الناف في التابلت */
+  header.main-header.header-glass.header-jood > nav.main-nav{
+    display: none !important;
+  }
+
+  /* 3) مجموعة الشعار */
+  header.main-header.header-glass.header-jood .brand{
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  /* تصغير النص لو ضاق */
+  header.main-header.header-glass.header-jood .brand-text{
+    min-width: 0 !important;
+  }
+  header.main-header.header-glass.header-jood .logo-title{
+    font-size: 1rem !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+  header.main-header.header-glass.header-jood .logo-subtitle{
+    font-size: .78rem !important;
+    opacity: .8 !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  /* 4) مجموعة الأيقونات (الهامبرغر + تسجيل الدخول + EN) */
+  header.main-header.header-glass.header-jood .header-actions{
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 10px !important;
+    flex: 0 0 auto !important;
+  }
+
+  /* زر الهامبرغر */
+  header.main-header.header-glass.header-jood .nav-toggle{
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 42px !important;
+    height: 38px !important;
+    border-radius: 999px !important;
+    border: 1px solid #d1d5db !important;
+    background: #fff !important;
+  }
+  header.main-header.header-glass.header-jood .nav-toggle-line{
+    background: #111827 !important;
+  }
+
+  /* زر EN وتسجيل الدخول */
+  header.main-header.header-glass.header-jood .header-actions .chip-btn{
+    height: 38px !important;
+    padding: 0 14px !important;
+    font-size: .86rem !important;
+    white-space: nowrap !important;
+  }
+}
+
+/*/*0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000/
+/* =========================
+   FINAL FIX – Header (No glass, no overlap, clean tablet)
+========================= */
+
+/* 1) إلغاء الشفافية نهائيًا */
+header.main-header.header-glass,
+header.main-header.header-jood{
+  background: #ffffff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: var(--shadow-soft) !important;
+  position: relative !important;
+  z-index: 1000 !important;
+}
+
+/* منع الهيدر من الطفو فوق السلايدر */
+.hero-slider,
+.hero-jood{
+  margin-top: 0 !important;
+}
+
+/* =========================
+   Tablet & Mobile (≤ 1024px)
+========================= */
+@media (max-width: 1024px){
+
+  /* الهيدر نفسه */
+  header.main-header.header-glass.header-jood{
+    max-width: 100% !important;
+    margin: 10px 12px !important;
+    padding: 10px 14px !important;
+    border-radius: 18px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 14px !important;
+  }
+
+  /* ❌ إخفاء روابط الناف */
+  header.main-header.header-glass.header-jood nav.main-nav{
+    display: none !important;
+  }
+
+  /* الشعار */
+  header.main-header.header-glass.header-jood .brand{
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  /* تصغير النص ومنع التداخل */
+  .brand-text{
+    min-width: 0 !important;
+  }
+  .logo-title,
+  .logo-subtitle{
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  /* الأزرار الثلاثة (☰ + login + EN) */
+  header.main-header .header-actions{
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    flex: 0 0 auto !important;
+  }
+
+  /* زر الهامبرغر */
+  .nav-toggle{
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 42px !important;
+    height: 38px !important;
+    background: #fff !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 999px !important;
+  }
+  .nav-toggle-line{
+    background: #111827 !important;
+  }
+
+  /* زر EN + تسجيل الدخول */
+  .header-actions .chip-btn{
+    height: 38px !important;
+    padding: 0 14px !important;
+    font-size: .85rem !important;
+    white-space: nowrap !important;
+  }
+}
+
+/* =========================
+   Mobile Menu Overlay (clean)
+========================= */
+body.nav-open{
+  overflow: hidden;
+}
+/*00000000000000000000000append0000000000000000000000000000000000/
+
+
+/* =========================================================
+   ✅ FINAL PATCH (ضعه آخر base.css)
+   - Sticky navbar on scroll
+   - No transparency / No glass
+   - Clean tablet layout (icons grouped)
+   - Hide main nav on tablet/mobile
+   - Side drawer works with body.nav-open (JS عندك جاهز)
+   ========================================================= */
+
+/* 0) Reset أي glass قديم */
+header.main-header.header-glass,
+header.main-header.header-jood,
+header.main-header.header-glass.header-jood{
+  background: #ffffff !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: var(--shadow-soft) !important;
+  border: 0 !important;
+}
+
+/* 1) تثبيت الهيدر أثناء السكرول (Sticky) */
+header.main-header.header-glass.header-jood{
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 9999 !important;
+
+  /* نخليها بعرض الصفحة */
+  max-width: 100% !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+}
+
+/* 2) عشان ما يتغطى أول محتوى تحت الهيدر */
+body{
+  padding-top: 0 !important;
+}
+
+/* 3) Desktop: الوضع الطبيعي */
+@media (min-width: 992px){
+  header.main-header.header-glass.header-jood{
+    padding: 10px 18px !important;
+  }
+
+  header.main-header.header-glass.header-jood nav.main-nav{
+    display: flex !important;
+  }
+
+  header.main-header.header-glass.header-jood .nav-toggle{
+    display: none !important;
+  }
+
+  .nav-overlay,
+  .side-nav{
+    display: none !important;
+  }
+}
+
+/* 4) Tablet + Mobile */
+@media (max-width: 991px){
+
+  /* الهيدر: صف واحد مرتب */
+  header.main-header.header-glass.header-jood{
+    padding: 10px 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+  }
+
+  /* نخفي روابط الناف داخل الهيدر */
+  header.main-header.header-glass.header-jood nav.main-nav{
+    display: none !important;
+  }
+
+  /* الشعار (يمين) */
+  header.main-header.header-glass.header-jood .brand{
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+  }
+
+  header.main-header.header-glass.header-jood .brand-text{
+    min-width: 0 !important;
+  }
+
+  header.main-header.header-glass.header-jood .logo-title,
+  header.main-header.header-glass.header-jood .logo-subtitle{
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  /* الأيقونات الثلاثة: (☰ + EN + تسجيل الدخول) على طرف واحد */
+  header.main-header.header-glass.header-jood .header-actions{
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 10px !important;
+    flex: 0 0 auto !important;
+  }
+
+  /* زر الهامبرغر */
+  header.main-header.header-glass.header-jood .nav-toggle{
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 42px !important;
+    height: 40px !important;
+    border-radius: 999px !important;
+    border: 1px solid #d1d5db !important;
+    background: #ffffff !important;
+    z-index: 10000 !important;
+  }
+
+  header.main-header.header-glass.header-jood .nav-toggle-line{
+    background: #111827 !important;
+  }
+
+  /* كبسولات EN / login */
+  header.main-header.header-glass.header-jood .header-actions .chip-btn{
+    height: 40px !important;
+    padding: 0 14px !important;
+    font-size: .88rem !important;
+    white-space: nowrap !important;
+  }
+
+  /* Overlay */
+  .nav-overlay{
+    display: block !important;
+    position: fixed !important;
+    inset: 0 !important;
+    background: rgba(15,23,42,.45) !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transition: opacity .2s ease !important;
+    z-index: 9000 !important;
+  }
+
+  /* Side drawer */
+  .side-nav{
+    display: block !important;
+    position: fixed !important;
+    top: 0 !important;
+    right: 0 !important;
+    height: 100vh !important;
+    width: min(86vw, 360px) !important;
+    background: #ffffff !important;
+    border-left: 1px solid rgba(15,23,42,.08) !important;
+    box-shadow: 0 18px 50px rgba(15,23,42,.22) !important;
+    transform: translateX(110%) !important;
+    transition: transform .22s ease !important;
+    z-index: 9500 !important;
+    padding: 12px !important;
+  }
+
+  /* فتح القائمة */
+  body.nav-open{
+    overflow: hidden !important;
+  }
+  body.nav-open .nav-overlayoverlay,
+  body.nav-open .nav-overlay{
+    opacity: 1 !important;
+    pointer-events: auto !important;
+  }
+  body.nav-open .side-nav{
+    transform: translateX(0) !important;
+  }
+}
+/*22222222222222222222222222222222222222222222222222222222222*/
+/* =========================================================
+   ✅ Side drawer فوق الهيدر بدون ما يلمس تخطيط الناف
+   ========================================================= */
+
+/* نخلي الدراور والاوفرلاي أعلى من الهيدر */
+@media (max-width: 991px){
+  header.main-header.header-glass.header-jood{
+    z-index: 9000 !important; /* الهيدر تحت */
+  }
+
+  .nav-overlay{
+    z-index: 20000 !important; /* فوق الهيدر */
+  }
+
+  .side-nav{
+    z-index: 21000 !important; /* فوق الكل */
+  }
+}

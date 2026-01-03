@@ -1,0 +1,228 @@
+/* =========================
+   Project Details Page
+   ========================= */
+
+.project-details-section{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 90px 16px 32px; /* مسافة من الناف + نهاية */
+}
+
+/* Header */
+.project-details-header{
+  margin-bottom: 18px;
+}
+.project-details-header h1{
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #0f172a;
+}
+.project-type,
+.project-location{
+  margin: 6px 0 0;
+  color: #475569;
+  font-size: .95rem;
+}
+
+/* Grid */
+.project-details-grid{
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px; /* يمنع تمدد الصورة */
+  gap: 22px;
+  align-items: start;
+}
+
+/* Main column */
+.project-main-column{
+  min-width: 0;
+}
+
+/* ===== Image (Fix huge images) ===== */
+.project-main-image-wrapper{
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(148,163,184,.35);
+  background: #f8fafc;
+
+  /* ✅ ارتفاع مناسب للصورة */
+  height: clamp(260px, 42vh, 480px);
+  box-shadow: 0 14px 30px rgba(15,23,42,.06);
+}
+
+.project-main-image{
+  width: 100%;
+  height: 100%;
+  display: block;
+
+  /* ✅ أهم سطرين لتصحيح التنسيق */
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Thumbs */
+.project-thumbs{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.project-thumb-btn{
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.project-thumb-btn img{
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid rgba(148,163,184,.45);
+  transition: .15s ease;
+}
+
+.project-thumb-btn:hover img{
+  transform: translateY(-1px);
+  box-shadow: 0 10px 18px rgba(15,23,42,.10);
+}
+
+/* Content */
+.project-main-column h2{
+  margin: 18px 0 10px;
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.project-description{
+  margin: 0;
+  color: #334155;
+  line-height: 1.9;
+  font-size: .98rem;
+}
+
+.project-dates{
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  color: #475569;
+  font-size: .9rem;
+}
+
+.project-dates span{
+  background: #f8fafc;
+  border: 1px solid rgba(148,163,184,.35);
+  padding: 8px 10px;
+  border-radius: 12px;
+}
+
+/* Side column */
+.project-side-column{
+  position: sticky;
+  top: 110px; /* يراعي ارتفاع الناف */
+}
+
+.project-funding-card{
+  background: #fff;
+  border: 1px solid rgba(148,163,184,.35);
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: 0 14px 30px rgba(15,23,42,.06);
+}
+
+.project-funding-card h3{
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 900;
+  color: #0f172a;
+}
+
+.funding-row{
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px dashed rgba(148,163,184,.35);
+  color: #334155;
+  font-size: .95rem;
+}
+.funding-row strong{
+  color: #0f172a;
+  font-weight: 900;
+}
+
+.funding-progress{
+  margin-top: 12px;
+}
+
+.progress-bar{
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: #eef2f7;
+  overflow: hidden;
+  border: 1px solid rgba(148,163,184,.25);
+}
+
+.progress-fill{
+  height: 100%;
+  border-radius: 999px;
+  background: #16a34a;
+}
+
+.progress-percent{
+  display: inline-block;
+  margin-top: 8px;
+  font-size: .9rem;
+  color: #475569;
+  font-weight: 800;
+}
+
+.project-status{
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #334155;
+  font-size: .95rem;
+}
+.project-status strong{
+  color: #0f172a;
+  font-weight: 900;
+}
+
+.btn-block{
+  width: 100%;
+  display: inline-flex;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+/* Responsive */
+@media (max-width: 1024px){
+  .project-details-grid{
+    grid-template-columns: 1fr;
+  }
+  .project-side-column{
+    position: static;
+  }
+  .project-details-section{
+    padding-top: 78px;
+  }
+}
+
+@media (max-width: 520px){
+  .project-main-image-wrapper{
+    height: 260px;
+    border-radius: 16px;
+  }
+  .project-thumb-btn img{
+    width: 64px;
+    height: 64px;
+  }
+}
